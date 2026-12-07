@@ -1,8 +1,8 @@
 {
-  "lastRunAt": "2026-12-03T20:36:41.730Z",
+  "lastRunAt": "2026-12-07T01:57:15.783Z",
   "trigger": "schedule",
-  "existing": 41683,
-  "fromSource": 41722,
-  "added": 28,
-  "total": 41711
+  "existing": 41711,
+  "fromSource": 41723,
+  "added": 1,
+  "total": 41712
 }
